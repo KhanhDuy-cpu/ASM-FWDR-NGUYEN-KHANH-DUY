@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "React JS",
+    "image": "/images/react.svg",
+    "color": "#111827"
+  },
+  {
+    "id": 2,
+    "name": "PHP",
+    "image": "/images/php.svg",
+    "color": "#4F5B93"
+  },
+  {
+    "id": 3,
+    "name": "Python",
+    "image": "/images/python.svg",
+    "color": "#3776AB"
+  },
+  {
+    "id": 4,
+    "name": ".NET Core",
+    "image": "/images/dotnet.svg",
+    "color": "#5C2D91"
+  },
+  {
+    "id": 5,
+    "name": "Spring Boot",
+    "image": "/images/spring-boot.svg",
+    "color": "#6DB33F"
+  }
+]

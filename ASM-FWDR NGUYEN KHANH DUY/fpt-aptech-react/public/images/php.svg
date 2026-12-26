@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <radialGradient id="phpGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#phpGrad)"/>
+  <ellipse cx="60" cy="60" rx="46" ry="26" fill="#4f5b93" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="60" y="69" text-anchor="middle" fill="#ffffff" font-family="Arial Black, Arial, sans-serif" font-size="30" font-style="italic" font-weight="900">php</text>
+</svg>

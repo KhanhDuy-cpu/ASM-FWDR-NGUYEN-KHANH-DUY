@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "HIGH SCHOOL STUDENT",
+    "image": "/images/high-school-student.svg",
+    "description": "You want to pursue information technology, want to study in a professional programming training environment, with a systematic program and guaranteed output."
+  },
+  {
+    "id": 2,
+    "title": "STUDENT",
+    "image": "/images/student.svg",
+    "description": "You want to pursue information technology, want to study in a professional programming training environment, with a systematic program and guaranteed output."
+  },
+  {
+    "id": 3,
+    "title": "WORKING",
+    "image": "/images/working.svg",
+    "description": "You want to pursue information technology, want to study in a professional programming training environment, with a systematic program and guaranteed output."
+  }
+]

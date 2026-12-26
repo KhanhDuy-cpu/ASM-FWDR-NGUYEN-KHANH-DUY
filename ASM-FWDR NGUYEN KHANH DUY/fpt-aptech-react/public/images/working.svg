@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#bg3)"/>
+  <!-- Office glass wall -->
+  <rect x="20" y="25" width="360" height="190" rx="8" fill="#ffffff" opacity="0.7"/>
+  <line x1="140" y1="25" x2="140" y2="215" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="260" y1="25" x2="260" y2="215" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Working professionals -->
+  <g transform="translate(55, 72)">
+    <circle cx="30" cy="30" r="20" fill="#fde68a"/>
+    <path d="M10 30 C10 10 50 10 50 30 L52 52 L8 52 Z" fill="#1e293b"/>
+    <rect x="6" y="54" width="48" height="90" rx="10" fill="#1e293b"/>
+  </g>
+  <g transform="translate(145, 58)">
+    <circle cx="32" cy="32" r="22" fill="#fcd34d"/>
+    <path d="M10 28 C10 10 54 10 54 28" fill="#0f172a"/>
+    <rect x="6" y="58" width="52" height="100" rx="10" fill="#a88b73"/>
+    <path d="M24 58 L32 82 L40 58" fill="#ffffff"/>
+  </g>
+  <g transform="translate(230, 74)">
+    <circle cx="28" cy="28" r="19" fill="#fde68a"/>
+    <path d="M9 26 C9 10 47 10 47 26" fill="#1e293b"/>
+    <rect x="6" y="52" width="44" height="90" rx="10" fill="#334155"/>
+    <path d="M22 52 L28 72 L34 52" fill="#ffffff"/>
+  </g>
+  <g transform="translate(295, 70)">
+    <circle cx="28" cy="28" r="19" fill="#fcd34d"/>
+    <path d="M9 28 C9 10 47 10 47 28 L49 52 L7 52 Z" fill="#451a03"/>
+    <rect x="6" y="52" width="44" height="92" rx="10" fill="#0f172a"/>
+  </g>
+  <!-- Silver laptop held in center -->
+  <polygon points="180,148 250,148 260,168 170,168" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+  <rect x="190" y="114" width="60" height="36" rx="3" fill="#94a3b8"/>
+  <rect x="194" y="118" width="52" height="28" fill="#0ea5e9"/>
+</svg>
